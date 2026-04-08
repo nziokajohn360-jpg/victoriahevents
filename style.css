@@ -504,6 +504,14 @@ footer i:hover{
         font-size: 16px;
     }
 
+    .hero{
+        height:400px;
+    }
+
+    .hero-btn{
+        margin:10px;
+    }
+
     .hero-title{
         font-size:30px;
     }
@@ -623,5 +631,5 @@ footer i:hover{
         margin-left: 0px;
     }
 
-    
+
 }

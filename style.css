@@ -5,6 +5,14 @@
     --text-color:#222222;
 }
 
+body,html{
+    width:100%;
+    height:100%;
+    transform: none;
+    zoom: 1;
+    overflow-x: hidden;
+}
+
 body{
     padding: 0;
     margin: 0;
@@ -467,101 +475,19 @@ footer i:hover{
     background-size: cover;
 }
 
-/* TABLETS */
-@media (max-width: 1024px){
-
+/*media queries*/
+@media (max-width: 768px){
     .hero-text{
-        width:90%;
-        font-size:22px;
+        width:100%;
     }
 
     .card-container{
         width:100%;
     }
 
-    .services-container{
-        width:100%;
-    }
-
-    .about-text{
-        width:90%;
-    }
-
-    .why-chose-us-container{
-        width:90%;
-        margin-left:0;
-    }
-
-    .gallery-container{
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .gallery-container img{
-        width:100%;
-    }
-
-    footer{
-        grid-template-columns: 1fr 1fr;
-        gap:20px;
-    }
-}
-
-
-/* MOBILE */
-@media (max-width: 768px){
-
-    #navbar{
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    ul{
-        flex-direction: column;
-        gap:10px;
-        padding-left:0;
-    }
-
-    .hero{
-        height:auto;
-        padding:40px 20px;
-    }
-
-    .hero-title{
-        font-size:28px;
-    }
-
-    .hero-text{
-        font-size:18px;
-    }
-
-    .card{
-        width:100%;
-    }
-
-    .why-chose-us-container{
-        padding:10px;
-    }
-
-    .why-chose-us p{
-        font-size:18px;
-        margin-left:20px;
-    }
-
     .gallery-container{
         grid-template-columns: 1fr;
-    }
-
-    .testimonial-container{
-        flex-direction: column;
-    }
-
-    .services-container{
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .service-card{
-        width:90%;
+        width:100%;
     }
 
     .mv-container{
@@ -570,43 +496,132 @@ footer i:hover{
 
     footer{
         grid-template-columns: 1fr;
-        text-align:center;
     }
 }
 
-
-/* SMALL PHONES */
 @media (max-width: 480px){
+    .navlink{
+        font-size: 16px;
+    }
 
     .hero-title{
-        font-size:24px;
+        font-size:30px;
     }
 
     .hero-text{
-        font-size:16px;
+        font-size:18px;
     }
 
     h3{
-        font-size:28px;
+        font-size:30px;
     }
 
     h4{
-        font-size:22px;
+        font-size:25px;
     }
 
-    h5{
-        font-size:28px;
-    }
-
-    h7{
-        font-size:24px;
+    .card-text{
+        font-size: 16px;
     }
 
     h8{
-        font-size:26px;
+        font-size: 30px;
     }
 
-    .btn{
+    .why-chose-us p{
+        font-size: 18px;
+    }
+
+    .client-name{
+        margin-left:10px;
+    }
+
+    h5{
+        font-size:30px;
+    }
+
+    .cta-section p{
+        font-size: 20px;
+        margin-top:-20px;
+    }
+
+    .services-container{
+        flex-direction: column;
         width:100%;
     }
+
+    .about-text{
+        width:100%;
+    }
+
+    .gallery-container{
+        grid-template-columns: 1fr;
+        width:90%;
+        padding: 20px;
+        margin:auto;
+    }
+
+    .gallery-container img{
+        width:100%;
+    }
+
+    nav ul{
+        display: none;
+    }
+
+    .testimonial-container{
+        flex-direction: column;
+        width:100%;
+        margin:auto;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .testimonial-card{
+        max-width:100%;
+    }
+
+    .why-chose-us-container{
+        width:100%;
+        margin:0px;
+        padding:20px;
+    }
+
+     h8{
+        margin-left: 0px;
+    }
+
+    .rec-card:nth-of-type(1) h8{
+        margin-left: 0px;
+    }   
+
+    .rec-card:nth-of-type(2) h8{
+        margin-left: 0px;
+    }
+
+    .rec-card:nth-of-type(3) h8{
+        margin-left: 0px;
+    }
+
+    .rec-card:nth-of-type(4) h8{
+        margin-left: 0px;
+    }
+
+    .rec-card:nth-of-type(1) p{
+        margin-left: 0px;
+    }
+
+    .rec-card:nth-of-type(2) p{
+        margin-left: 0px;
+    }
+
+    .rec-card:nth-of-type(3) p{
+        margin-left: 0px;
+    }
+
+    .rec-card:nth-of-type(4) p{
+        margin-left: 0px;
+    }
+
+    
 }
